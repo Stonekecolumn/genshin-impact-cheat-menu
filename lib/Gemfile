@@ -1,0 +1,5 @@
+# genshin-impact-cheat-menu gems (build svkc-16c7dc)
+source "https://rubygems.org"
+
+gem "rspec"
+# page-svkc-16c7dc
