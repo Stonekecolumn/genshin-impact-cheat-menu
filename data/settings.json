@@ -1,0 +1,15 @@
+{
+  "build": "svkc-16c7dc",
+  "stack": [
+    "rust",
+    "csharp",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 883,
+  "mark": "page-svkc-16c7dc"
+}
