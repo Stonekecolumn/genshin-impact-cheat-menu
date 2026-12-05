@@ -1,0 +1,8 @@
+# svkc-16c7dc
+.bundle/
+target/
+obj/
+*.gem
+tmp/
+Thumbs.db
+# page-svkc-16c7dc
